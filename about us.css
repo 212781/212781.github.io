@@ -1,0 +1,45 @@
+.linkbalk ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-color: rgb(73, 78, 133);
+    text-align: center;
+}
+
+.linkbalk a {
+    display: block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 14px 140px;
+}
+
+.about-titel{
+  background-image: url(assets/yard\ at\ night.png);
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 7.5%;
+}
+
+.about-body{
+    background-image: url(assets/honour.png);
+    color: rgb(253, 253, 253);
+    -webkit-text-stroke: 1px rgb(0, 0, 0);
+    font-size: xx-large;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.footer{
+    background-color: #4e50ae;
+    color: white;
+    text-align: center;
+}

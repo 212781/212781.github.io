@@ -1,0 +1,51 @@
+.linkbalk ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-color: rgb(73, 78, 133);
+    text-align: center;
+}
+
+.linkbalk a {
+    display: block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 14px 140px;
+}
+
+.titel {
+    text-align: center;
+    background-image: url(assets/superflat.jpg);
+    color: rgb(32, 54, 62);
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.form-custom{
+  background-color: #6ab25e;
+  margin-top: 25px;
+  margin-right: 500px;
+  margin-left: 20px;
+  border-style: outset;
+  border-width: 7px;
+  border-color: #4e50ae;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.form-custom h2{
+  display: flex;
+  align-items: center;
+}
+
+.footer{
+    background-color: #35379e;
+    color: white;
+    text-align: center;
+    margin-top: 10px;
+}

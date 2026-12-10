@@ -1,0 +1,41 @@
+.linkbalk ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-color: rgb(73, 78, 133);
+    text-align: center;
+}
+
+.linkbalk a {
+    display: block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 14px 140px;
+}
+
+.koptekst h1{
+    background-image: url(assets/yard.jpg);
+    padding: 200px 200px;
+    display: flex;
+    color: #444c46;
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+.koptekst{
+    text-align: center;
+
+}
+
+.koptekst p{
+margin-top: 0px;
+}
+
+.footer{
+    background-color: #4e50ae;
+    color: white;
+    text-align: center;
+}
